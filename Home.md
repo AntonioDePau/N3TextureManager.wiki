@@ -1,4 +1,4 @@
-Welcome to the 3NTextureManager wiki!
+Welcome to the N3TextureManager wiki!
 
 # File formats
 | Format | Type |
